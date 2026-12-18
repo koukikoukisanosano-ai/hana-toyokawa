@@ -1,5 +1,5 @@
 {
- "when": "2026-12-12",
+ "when": "2026-12-19",
  "method": "gbm",
  "n_days": 648,
  "strategies": [
